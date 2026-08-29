@@ -1,0 +1,10 @@
+[project]
+name = "robot-power-twin"
+version = "0.1.0"
+description = "Physics-informed digital twin for a compact robot controller power module"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "pandas>=2.0", "streamlit>=1.36", "plotly>=5.22"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
