@@ -2,6 +2,10 @@
 
 A Python-based digital twin for a compact robot-controller power stage. It supports architecture trade studies across robot duty cycles, converter losses, thermal limits, EMI/ripple indicators, fault injection, and cabinet airflow.
 
+## Dashboard preview
+
+![Robot Controller Power Module Digital Twin dashboard](assets/dashboard-preview.jpeg)
+
 ## Why it is a stronger master's project
 
 The project separates a **physics-informed simulation core** from the visual dashboard. This makes model assumptions testable, supports design-space exploration, and allows later validation with laboratory data or Simulink reference models.
